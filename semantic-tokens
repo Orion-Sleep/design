@@ -2903,7 +2903,7 @@
           "circular": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               },
               "active": {
                 "value": "#6797da"
@@ -2913,7 +2913,7 @@
           "bar": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               },
               "active": {
                 "value": "#6797da"
@@ -2926,7 +2926,7 @@
           "arc": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               },
               "active": {
                 "value": "#6797da"
@@ -2938,13 +2938,13 @@
           "text_input": {
             "border": {
               "main": {
-                "value": "rgba(224, 232, 245, 0.1300)"
+                "value": "rgba(228, 232, 238, 0.1300)"
               },
               "active": {
                 "value": "#84b5fb"
               },
               "disabled": {
-                "value": "rgba(224, 232, 245, 0.0500)"
+                "value": "rgba(228, 232, 238, 0.0500)"
               },
               "error": {
                 "value": "#e87574"
@@ -2965,7 +2965,7 @@
           "radio": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "active": {
                 "value": "#6797da"
@@ -2978,7 +2978,7 @@
             },
             "border": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.2000)"
+                "value": "rgba(226, 232, 241, 0.2000)"
               }
             }
           },
@@ -2988,7 +2988,7 @@
                 "value": "#6797da"
               },
               "main": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               }
             },
             "foreground": {
@@ -2998,7 +2998,7 @@
             },
             "border": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.2000)"
+                "value": "rgba(226, 232, 241, 0.2000)"
               }
             }
           }
@@ -3007,33 +3007,33 @@
           "default": {
             "background": {
               "elevated": {
-                "value": "#171c23"
+                "value": "#1a1c1f"
               },
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "main_transparent": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               },
               "selected": {
                 "value": "rgba(147, 192, 255, 0.1000)"
               },
               "transparent": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               }
             },
             "border": {
               "main": {
-                "value": "rgba(224, 232, 245, 0.0300)"
+                "value": "rgba(228, 232, 238, 0.0300)"
               },
               "selected": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "elevated": {
-                "value": "rgba(219, 233, 253, 0.0700)"
+                "value": "rgba(226, 232, 241, 0.0700)"
               },
               "secondary": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               }
             },
             "shadow": {
@@ -3047,10 +3047,10 @@
             "divider": {
               "background": {
                 "main": {
-                  "value": "#30343a"
+                  "value": "#323437"
                 },
                 "secondary": {
-                  "value": "#30343a"
+                  "value": "#323437"
                 }
               }
             }
@@ -3059,10 +3059,10 @@
             "user_panel": {
               "background": {
                 "main": {
-                  "value": "rgba(219, 233, 253, 0.2800)"
+                  "value": "rgba(226, 232, 241, 0.2800)"
                 },
                 "selected": {
-                  "value": "rgba(219, 233, 253, 0.4800)"
+                  "value": "rgba(226, 232, 241, 0.4800)"
                 }
               },
               "shadow": {
@@ -3073,44 +3073,44 @@
             },
             "background": {
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "gradient_0": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "gradient_22": {
-                "value": "rgba(16, 20, 25, 0.9000)"
+                "value": "rgba(16, 18, 20, 0.9000)"
               },
               "gradient_50": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               },
               "gradient_71": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               },
               "gradient_86": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               },
               "gradient_100": {
-                "value": "#101419"
+                "value": "#101214"
               }
             }
           },
           "sleep_test": {
             "background": {
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "main_transparent": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               },
               "gradient_0": {
-                "value": "rgba(16, 20, 25, 0.8100)"
+                "value": "rgba(16, 18, 20, 0.8100)"
               },
               "gradient_50": {
-                "value": "rgba(16, 20, 25, 0.6300)"
+                "value": "rgba(16, 18, 20, 0.6300)"
               },
               "gradient_100": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               }
             },
             "border": {
@@ -3143,7 +3143,7 @@
             },
             "background": {
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               }
             }
           },
@@ -3161,7 +3161,7 @@
             },
             "background": {
               "main": {
-                "value": "#171c23"
+                "value": "#1a1c1f"
               },
               "overlay": {
                 "value": "rgba(101, 165, 255, 0.2700)"
@@ -3171,7 +3171,7 @@
           "device_overlay": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.0600)"
+                "value": "rgba(226, 232, 241, 0.0600)"
               }
             }
           },
@@ -3183,42 +3183,42 @@
             },
             "background": {
               "gradient_0": {
-                "value": "rgba(16, 20, 25, 0.0700)"
+                "value": "rgba(16, 18, 20, 0.0700)"
               },
               "gradient_40": {
-                "value": "rgba(16, 20, 25, 0.1500)"
+                "value": "rgba(16, 18, 20, 0.1500)"
               },
               "gradient_70": {
-                "value": "rgba(16, 20, 25, 0.5000)"
+                "value": "rgba(16, 18, 20, 0.5000)"
               },
               "gradient_100": {
-                "value": "rgba(16, 20, 25, 0.9000)"
+                "value": "rgba(16, 18, 20, 0.9000)"
               },
               "badge": {
-                "value": "rgba(219, 233, 253, 0.2800)"
+                "value": "rgba(226, 232, 241, 0.2800)"
               }
             }
           },
           "action_card_small": {
             "background": {
               "gradient_0": {
-                "value": "rgba(16, 20, 25, 0.0700)"
+                "value": "rgba(16, 18, 20, 0.0700)"
               },
               "gradient_40": {
-                "value": "rgba(16, 20, 25, 0.1500)"
+                "value": "rgba(16, 18, 20, 0.1500)"
               },
               "gradient_70": {
-                "value": "rgba(16, 20, 25, 0.5000)"
+                "value": "rgba(16, 18, 20, 0.5000)"
               },
               "gradient_100": {
-                "value": "rgba(16, 20, 25, 0.9000)"
+                "value": "rgba(16, 18, 20, 0.9000)"
               }
             }
           },
           "loading": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.2000)"
+                "value": "rgba(226, 232, 241, 0.2000)"
               }
             }
           }
@@ -3237,26 +3237,26 @@
           },
           "background": {
             "main": {
-              "value": "#080b0e"
+              "value": "#090b0c"
             },
             "main_transparent": {
-              "value": "rgba(8, 11, 14, 0.0000)"
+              "value": "rgba(9, 11, 12, 0.0000)"
             },
             "main_transparent_secondary": {
-              "value": "rgba(8, 11, 14, 0.6000)"
+              "value": "rgba(9, 11, 12, 0.6000)"
             },
             "divider": {
               "value": "rgba(255, 255, 255, 0.1200)"
             },
             "sheet": {
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "main_transparent": {
-                "value": "rgba(16, 20, 25, 0.0000)"
+                "value": "rgba(16, 18, 20, 0.0000)"
               },
               "grabber": {
-                "value": "#30343a"
+                "value": "#323437"
               }
             }
           },
@@ -3353,7 +3353,7 @@
               "value": "#95d0f8"
             },
             "overlay": {
-              "value": "rgba(219, 233, 253, 0.1200)"
+              "value": "rgba(226, 232, 241, 0.1200)"
             }
           },
           "tetrahedral": {
@@ -3376,7 +3376,7 @@
         "information_chip": {
           "background": {
             "main": {
-              "value": "rgba(219, 233, 253, 0.1200)"
+              "value": "rgba(226, 232, 241, 0.1200)"
             }
           },
           "foreground": {
@@ -3576,14 +3576,14 @@
               },
               "shadow": {
                 "main": {
-                  "value": "rgba(219, 233, 253, 0.3600)"
+                  "value": "rgba(226, 232, 241, 0.3600)"
                 }
               }
             },
             "tooltip": {
               "background": {
                 "main": {
-                  "value": "rgba(219, 233, 253, 0.1200)"
+                  "value": "rgba(226, 232, 241, 0.1200)"
                 }
               },
               "shadow": {
@@ -3595,17 +3595,17 @@
           },
           "background": {
             "main": {
-              "value": "rgba(22, 29, 39, 0.6900)"
+              "value": "rgba(26, 29, 34, 0.6900)"
             }
           }
         },
         "segmented_picker": {
           "background": {
             "main": {
-              "value": "#101419"
+              "value": "#101214"
             },
             "selected": {
-              "value": "#222d3b"
+              "value": "#282d33"
             },
             "notification_dot": {
               "value": "#90b9f1"
@@ -3613,7 +3613,7 @@
           },
           "border": {
             "main": {
-              "value": "rgba(219, 233, 253, 0.0600)"
+              "value": "rgba(226, 232, 241, 0.0600)"
             }
           },
           "foreground": {
@@ -3637,7 +3637,7 @@
           "v2": {
             "background": {
               "main": {
-                "value": "rgba(219, 231, 250, 0.1500)"
+                "value": "rgba(225, 230, 239, 0.1500)"
               },
               "selected": {
                 "value": "rgba(204, 204, 204, 0.1200)"
@@ -3656,7 +3656,7 @@
         "mattress_tooltip": {
           "background": {
             "main": {
-              "value": "rgba(219, 233, 253, 0.1200)"
+              "value": "rgba(226, 232, 241, 0.1200)"
             }
           },
           "border": {
@@ -3684,10 +3684,10 @@
           "tertiary": {
             "background": {
               "main": {
-                "value": "rgba(224, 232, 245, 0.1200)"
+                "value": "rgba(228, 232, 238, 0.1200)"
               },
               "disabled": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "active": {
                 "value": "rgba(132, 181, 251, 0.1200)"
@@ -3714,7 +3714,7 @@
                 "value": "rgba(68, 122, 202, 0.9000)"
               },
               "disabled": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "loading": {
                 "value": "rgba(255, 255, 255, 0.0500)"
@@ -3737,10 +3737,10 @@
           "power": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               },
               "disabled": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "active": {
                 "value": "rgba(58, 83, 75, 0.5000)"
@@ -3769,13 +3769,13 @@
           "icon": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               },
               "disabled": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "loading": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               }
             },
             "foreground": {
@@ -3790,10 +3790,10 @@
           "secondary": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.0600)"
+                "value": "rgba(226, 232, 241, 0.0600)"
               },
               "disabled": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               }
             },
             "foreground": {
@@ -3811,7 +3811,7 @@
                 "value": "rgba(128, 41, 41, 0.9000)"
               },
               "disabled": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               }
             },
             "foreground": {
@@ -3862,12 +3862,12 @@
         "toast": {
           "background": {
             "main": {
-              "value": "#171c23"
+              "value": "#1a1c1f"
             }
           },
           "border": {
             "main": {
-              "value": "rgba(224, 232, 245, 0.0300)"
+              "value": "rgba(228, 232, 238, 0.0300)"
             }
           },
           "shadow": {
@@ -3958,7 +3958,7 @@
           "system": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.2000)"
+                "value": "rgba(226, 232, 241, 0.2000)"
               },
               "active": {
                 "value": "#6797da"
@@ -4082,16 +4082,16 @@
         "sleep_test": {
           "overlay": {
             "gradient_0": {
-              "value": "rgba(8, 11, 14, 0.0000)"
+              "value": "rgba(9, 11, 12, 0.0000)"
             },
             "gradient_30": {
-              "value": "rgba(8, 11, 14, 0.1000)"
+              "value": "rgba(9, 11, 12, 0.1000)"
             },
             "gradient_70": {
-              "value": "rgba(8, 11, 14, 0.9800)"
+              "value": "rgba(9, 11, 12, 0.9800)"
             },
             "gradient_100": {
-              "value": "#080b0e"
+              "value": "#090b0c"
             }
           },
           "cards": {
@@ -4129,10 +4129,10 @@
           "cell": {
             "background": {
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "divider": {
-                "value": "rgba(224, 232, 245, 0.0500)"
+                "value": "rgba(228, 232, 238, 0.0500)"
               }
             },
             "foreground": {
@@ -4147,7 +4147,7 @@
           "option_button": {
             "background": {
               "main": {
-                "value": "#101419"
+                "value": "#101214"
               },
               "active": {
                 "value": "rgba(132, 181, 251, 0.1000)"
@@ -4172,16 +4172,16 @@
           "sheet": {
             "referral": {
               "gradient_0": {
-                "value": "rgba(8, 11, 14, 0.0000)"
+                "value": "rgba(9, 11, 12, 0.0000)"
               },
               "gradient_40": {
-                "value": "rgba(8, 11, 14, 0.1500)"
+                "value": "rgba(9, 11, 12, 0.1500)"
               },
               "gradient_70": {
-                "value": "rgba(8, 11, 14, 0.7600)"
+                "value": "rgba(9, 11, 12, 0.7600)"
               },
               "gradient_100": {
-                "value": "#080b0e"
+                "value": "#090b0c"
               }
             }
           },
@@ -4196,16 +4196,16 @@
         "force_app_update": {
           "overlay": {
             "gradient_0": {
-              "value": "rgba(8, 11, 14, 0.0000)"
+              "value": "rgba(9, 11, 12, 0.0000)"
             },
             "gradient_40": {
-              "value": "rgba(8, 11, 14, 0.1500)"
+              "value": "rgba(9, 11, 12, 0.1500)"
             },
             "gradient_70": {
-              "value": "rgba(8, 11, 14, 0.6000)"
+              "value": "rgba(9, 11, 12, 0.6000)"
             },
             "gradient_100": {
-              "value": "rgba(8, 11, 14, 0.8200)"
+              "value": "rgba(9, 11, 12, 0.8200)"
             }
           },
           "foreground": {
@@ -4241,7 +4241,7 @@
                   "value": "rgba(255, 255, 255, 0.0600)"
                 },
                 "secondary": {
-                  "value": "rgba(219, 233, 253, 0.1200)"
+                  "value": "rgba(226, 232, 241, 0.1200)"
                 },
                 "divider": {
                   "value": "rgba(255, 255, 255, 0.1200)"
@@ -4268,16 +4268,16 @@
             },
             "text_fade": {
               "0": {
-                "value": "rgba(8, 11, 14, 0.0000)"
+                "value": "rgba(9, 11, 12, 0.0000)"
               },
               "100": {
-                "value": "#080b0e"
+                "value": "#090b0c"
               },
               "30": {
-                "value": "rgba(8, 11, 14, 0.3000)"
+                "value": "rgba(9, 11, 12, 0.3000)"
               },
               "70": {
-                "value": "rgba(8, 11, 14, 0.7000)"
+                "value": "rgba(9, 11, 12, 0.7000)"
               }
             }
           },
@@ -4360,7 +4360,7 @@
                 "value": "rgba(255, 255, 255, 0.1200)"
               },
               "active": {
-                "value": "rgba(219, 233, 253, 0.7500)"
+                "value": "rgba(226, 232, 241, 0.7500)"
               }
             }
           },
@@ -4409,16 +4409,16 @@
         "maintenance": {
           "overlay": {
             "gradient_0": {
-              "value": "rgba(8, 11, 14, 0.0000)"
+              "value": "rgba(9, 11, 12, 0.0000)"
             },
             "gradient_40": {
-              "value": "rgba(8, 11, 14, 0.0000)"
+              "value": "rgba(9, 11, 12, 0.0000)"
             },
             "gradient_70": {
-              "value": "rgba(8, 11, 14, 0.9000)"
+              "value": "rgba(9, 11, 12, 0.9000)"
             },
             "gradient_100": {
-              "value": "#080b0e"
+              "value": "#090b0c"
             }
           }
         },
@@ -4435,15 +4435,15 @@
                   "value": "rgba(255, 255, 255, 0.0600)"
                 },
                 "active": {
-                  "value": "rgba(219, 233, 253, 0.1500)"
+                  "value": "rgba(226, 232, 241, 0.1500)"
                 }
               },
               "shadow": {
                 "active": {
-                  "value": "rgba(219, 233, 253, 0.1200)"
+                  "value": "rgba(226, 232, 241, 0.1200)"
                 },
                 "active_inner": {
-                  "value": "rgba(219, 233, 253, 0.0800)"
+                  "value": "rgba(226, 232, 241, 0.0800)"
                 }
               }
             }
@@ -4462,7 +4462,7 @@
         "context_overlay": {
           "background": {
             "main": {
-              "value": "#192637"
+              "value": "#20262e"
             }
           },
           "border": {
@@ -4490,10 +4490,10 @@
             "movements": {
               "background": {
                 "gradient_start": {
-                  "value": "rgba(219, 233, 253, 0.2000)"
+                  "value": "rgba(226, 232, 241, 0.2000)"
                 },
                 "gradient_end": {
-                  "value": "rgba(219, 233, 253, 0.6000)"
+                  "value": "rgba(226, 232, 241, 0.6000)"
                 },
                 "main": {
                   "value": "rgba(255, 255, 255, 0.0600)"
@@ -4503,7 +4503,7 @@
             "tooltip": {
               "background": {
                 "main": {
-                  "value": "rgba(233, 242, 255, 0.6600)"
+                  "value": "rgba(237, 241, 247, 0.6600)"
                 }
               },
               "foreground": {
@@ -4538,7 +4538,7 @@
                 "value": "#74adff"
               },
               "progress": {
-                "value": "rgba(219, 233, 253, 0.0600)"
+                "value": "rgba(226, 232, 241, 0.0600)"
               },
               "overlay": {
                 "value": "rgba(145, 176, 255, 0.1400)"
@@ -4546,13 +4546,13 @@
             },
             "border": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.2000)"
+                "value": "rgba(226, 232, 241, 0.2000)"
               },
               "secondary": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               },
               "data_loss": {
-                "value": "rgba(219, 233, 253, 0.2000)"
+                "value": "rgba(226, 232, 241, 0.2000)"
               },
               "marker": {
                 "value": "#e2e7ee"
@@ -4561,7 +4561,7 @@
             "schedule": {
               "background": {
                 "average": {
-                  "value": "rgba(219, 233, 253, 0.0600)"
+                  "value": "rgba(226, 232, 241, 0.0600)"
                 }
               },
               "foreground": {
@@ -4583,7 +4583,7 @@
                 "value": "#ffb85c"
               },
               "indeterminate": {
-                "value": "rgba(219, 233, 253, 0.4800)"
+                "value": "rgba(226, 232, 241, 0.4800)"
               }
             },
             "overlay": {
@@ -4597,7 +4597,7 @@
                 "value": "rgba(248, 178, 87, 0.1800)"
               },
               "indeterminate": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               }
             },
             "overlay_bottom": {
@@ -4630,10 +4630,10 @@
             },
             "background": {
               "main": {
-                "value": "#282f39"
+                "value": "#2c2f33"
               },
               "secondary": {
-                "value": "rgba(219, 233, 253, 0.2800)"
+                "value": "rgba(226, 232, 241, 0.2800)"
               }
             }
           },
@@ -4649,10 +4649,10 @@
         "avatar": {
           "background": {
             "gradient_0": {
-              "value": "#242a30"
+              "value": "#272a2c"
             },
             "gradient_100": {
-              "value": "#1f252c"
+              "value": "#222528"
             }
           },
           "forerground": {
@@ -4662,16 +4662,16 @@
           },
           "border": {
             "main": {
-              "value": "#080b0e"
+              "value": "#090b0c"
             },
             "secondary": {
-              "value": "rgba(224, 232, 245, 0.0500)"
+              "value": "rgba(228, 232, 238, 0.0500)"
             }
           },
           "badge": {
             "background": {
               "main": {
-                "value": "#3e4955"
+                "value": "#43484e"
               }
             }
           }
@@ -4679,7 +4679,7 @@
         "skeleton": {
           "background": {
             "main": {
-              "value": "rgba(219, 233, 253, 0.1200)"
+              "value": "rgba(226, 232, 241, 0.1200)"
             }
           }
         },
@@ -4704,13 +4704,13 @@
             },
             "overlay": {
               "gradient_25": {
-                "value": "rgba(8, 11, 14, 0.2500)"
+                "value": "rgba(9, 11, 12, 0.2500)"
               },
               "gradient_30": {
-                "value": "rgba(8, 11, 14, 0.3000)"
+                "value": "rgba(9, 11, 12, 0.3000)"
               },
               "gradient_85": {
-                "value": "rgba(8, 11, 14, 0.8500)"
+                "value": "rgba(9, 11, 12, 0.8500)"
               }
             },
             "drag": {
@@ -4963,10 +4963,10 @@
         "widget": {
           "background": {
             "gradient_0": {
-              "value": "#1c2228"
+              "value": "#1f2224"
             },
             "gradient_100": {
-              "value": "#101419"
+              "value": "#101214"
             }
           }
         },
@@ -5056,7 +5056,7 @@
           "cards": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.0600)"
+                "value": "rgba(226, 232, 241, 0.0600)"
               },
               "elevated": {
                 "value": "#302228"
@@ -5064,7 +5064,7 @@
             },
             "border": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.0500)"
+                "value": "rgba(226, 232, 241, 0.0500)"
               },
               "elevated": {
                 "value": "rgba(255, 255, 255, 0.0600)"
@@ -5146,10 +5146,10 @@
           "segmented_picker": {
             "background": {
               "main": {
-                "value": "rgba(219, 233, 253, 0.0600)"
+                "value": "rgba(226, 232, 241, 0.0600)"
               },
               "selected": {
-                "value": "rgba(219, 233, 253, 0.1200)"
+                "value": "rgba(226, 232, 241, 0.1200)"
               }
             }
           },
@@ -5183,7 +5183,7 @@
         "badge": {
           "background": {
             "main": {
-              "value": "#3e4955"
+              "value": "#43484e"
             }
           }
         },
@@ -5195,36 +5195,36 @@
           },
           "selection": {
             "main": {
-              "value": "rgba(219, 231, 250, 0.1500)"
+              "value": "rgba(225, 230, 239, 0.1500)"
             }
           }
         },
         "scrim": {
           "gradient_0": {
-            "value": "rgba(8, 11, 14, 0.3500)"
+            "value": "rgba(9, 11, 12, 0.3500)"
           },
           "gradient_30": {
-            "value": "rgba(8, 11, 14, 0.0000)"
+            "value": "rgba(9, 11, 12, 0.0000)"
           },
           "gradient_70": {
-            "value": "rgba(8, 11, 14, 0.8000)"
+            "value": "rgba(9, 11, 12, 0.8000)"
           },
           "gradient_100": {
-            "value": "rgba(8, 11, 14, 0.9200)"
+            "value": "rgba(9, 11, 12, 0.9200)"
           }
         },
         "glass_card": {
           "background": {
             "main": {
-              "value": "rgba(219, 231, 250, 0.1500)"
+              "value": "rgba(225, 230, 239, 0.1500)"
             },
             "secondary": {
-              "value": "rgba(49, 54, 61, 0.4800)"
+              "value": "rgba(51, 54, 57, 0.4800)"
             }
           },
           "divider": {
             "main": {
-              "value": "rgba(224, 232, 245, 0.1200)"
+              "value": "rgba(228, 232, 238, 0.1200)"
             }
           }
         },
@@ -5238,7 +5238,7 @@
         "status_card": {
           "background": {
             "main": {
-              "value": "rgba(22, 29, 39, 0.4500)"
+              "value": "rgba(26, 29, 34, 0.4500)"
             }
           }
         }
