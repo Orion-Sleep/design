@@ -534,6 +534,38 @@
               "grabber": {
                 "value": "#d6d6d6"
               }
+            },
+            "home_overlay": {
+              "gradient_10": {
+                "value": "rgba(242, 238, 231, 0.0000)"
+              },
+              "gradient_20": {
+                "value": "rgba(242, 238, 231, 0.0170)"
+              },
+              "gradient_30": {
+                "value": "rgba(242, 238, 231, 0.0860)"
+              },
+              "gradient_40": {
+                "value": "rgba(242, 238, 231, 0.2090)"
+              },
+              "gradient_50": {
+                "value": "rgba(242, 238, 231, 0.3750)"
+              },
+              "gradient_60": {
+                "value": "rgba(242, 238, 231, 0.5620)"
+              },
+              "gradient_70": {
+                "value": "rgba(242, 238, 231, 0.7460)"
+              },
+              "gradient_80": {
+                "value": "rgba(242, 238, 231, 0.8990)"
+              },
+              "gradient_88": {
+                "value": "rgba(242, 238, 231, 0.9760)"
+              },
+              "gradient_95": {
+                "value": "#f2eee7"
+              }
             }
           },
           "primary": {
@@ -2517,6 +2549,13 @@
               "value": "rgba(22, 29, 39, 0.4500)"
             }
           }
+        },
+        "status_bar": {
+          "shadow": {
+            "main": {
+              "value": "rgba(0, 0, 0, 0.2000)"
+            }
+          }
         }
       },
       "shadow": {
@@ -2719,6 +2758,19 @@
                   "value": "10px"
                 }
               }
+            }
+          }
+        },
+        "status_bar": {
+          "drop": {
+            "x": {
+              "value": "0px"
+            },
+            "y": {
+              "value": "0px"
+            },
+            "blur": {
+              "value": "10px"
             }
           }
         }
@@ -3257,6 +3309,38 @@
               },
               "grabber": {
                 "value": "#323437"
+              }
+            },
+            "home_overlay": {
+              "gradient_10": {
+                "value": "rgba(7, 9, 11, 0.0000)"
+              },
+              "gradient_20": {
+                "value": "rgba(7, 9, 11, 0.0170)"
+              },
+              "gradient_30": {
+                "value": "rgba(7, 9, 11, 0.0860)"
+              },
+              "gradient_40": {
+                "value": "rgba(7, 9, 11, 0.2090)"
+              },
+              "gradient_50": {
+                "value": "rgba(7, 9, 11, 0.3750)"
+              },
+              "gradient_60": {
+                "value": "rgba(7, 9, 11, 0.5620)"
+              },
+              "gradient_70": {
+                "value": "rgba(7, 9, 11, 0.7460)"
+              },
+              "gradient_80": {
+                "value": "rgba(7, 9, 11, 0.8990)"
+              },
+              "gradient_88": {
+                "value": "rgba(7, 9, 11, 0.9760)"
+              },
+              "gradient_95": {
+                "value": "#07090b"
               }
             }
           },
@@ -5241,6 +5325,13 @@
               "value": "rgba(26, 29, 34, 0.4500)"
             }
           }
+        },
+        "status_bar": {
+          "shadow": {
+            "main": {
+              "value": "rgba(0, 0, 0, 0.2000)"
+            }
+          }
         }
       },
       "shadow": {
@@ -5443,6 +5534,19 @@
                   "value": "10px"
                 }
               }
+            }
+          }
+        },
+        "status_bar": {
+          "drop": {
+            "x": {
+              "value": "0px"
+            },
+            "y": {
+              "value": "0px"
+            },
+            "blur": {
+              "value": "10px"
             }
           }
         }
