@@ -2551,6 +2551,11 @@
           }
         },
         "status_bar": {
+          "background": {
+            "main": {
+              "value": "#1c1f22"
+            }
+          },
           "shadow": {
             "main": {
               "value": "rgba(0, 0, 0, 0.2000)"
@@ -5327,6 +5332,11 @@
           }
         },
         "status_bar": {
+          "background": {
+            "main": {
+              "value": "#1c1f22"
+            }
+          },
           "shadow": {
             "main": {
               "value": "rgba(0, 0, 0, 0.2000)"
