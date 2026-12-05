@@ -2561,6 +2561,20 @@
               "value": "rgba(0, 0, 0, 0.2000)"
             }
           }
+        },
+        "offer": {
+          "band": {
+            "background": {
+              "main": {
+                "value": "rgba(182, 81, 96, 0.4000)"
+              }
+            },
+            "foreground": {
+              "main": {
+                "value": "#fff5f8"
+              }
+            }
+          }
         }
       },
       "shadow": {
@@ -5340,6 +5354,20 @@
           "shadow": {
             "main": {
               "value": "rgba(0, 0, 0, 0.2000)"
+            }
+          }
+        },
+        "offer": {
+          "band": {
+            "background": {
+              "main": {
+                "value": "rgba(182, 81, 96, 0.4000)"
+              }
+            },
+            "foreground": {
+              "main": {
+                "value": "#fff5f8"
+              }
             }
           }
         }
