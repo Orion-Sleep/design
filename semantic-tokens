@@ -116,6 +116,9 @@
           },
           "device_onboarding": {
             "value": "64px"
+          },
+          "sheet": {
+            "value": "10px"
           }
         },
         "insights": {
@@ -145,6 +148,11 @@
             },
             "main": {
               "value": "0.8px"
+            }
+          },
+          "card": {
+            "main": {
+              "value": "60px"
             }
           }
         },
@@ -420,27 +428,6 @@
             "background": {
               "main": {
                 "value": "rgba(255, 255, 255, 0.8000)"
-              }
-            }
-          },
-          "insights": {
-            "foreground": {
-              "gradient_0": {
-                "value": "#5da3ff"
-              },
-              "gradient_50": {
-                "value": "#3387f8"
-              },
-              "gradient_100": {
-                "value": "#4993fc"
-              }
-            },
-            "background": {
-              "main": {
-                "value": "#ebf4fc"
-              },
-              "overlay": {
-                "value": "#b7d6ff"
               }
             }
           },
@@ -1204,6 +1191,9 @@
           },
           "loading": {
             "value": "rgba(0, 0, 0, 0.2000)"
+          },
+          "share": {
+            "value": "rgba(0, 0, 0, 0.4800)"
           }
         },
         "sliders": {
@@ -1779,151 +1769,6 @@
             }
           }
         },
-        "insights": {
-          "graphs": {
-            "foreground": {
-              "medium": {
-                "value": "#a8c3fe"
-              },
-              "heavy": {
-                "value": "#749ef3"
-              },
-              "description": {
-                "value": "#9a9a98"
-              },
-              "light": {
-                "value": "#dfedff"
-              }
-            },
-            "movements": {
-              "background": {
-                "gradient_start": {
-                  "value": "rgba(0, 0, 0, 0.0600)"
-                },
-                "gradient_end": {
-                  "value": "rgba(0, 0, 0, 0.0900)"
-                },
-                "main": {
-                  "value": "rgba(0, 0, 0, 0.0600)"
-                }
-              }
-            },
-            "tooltip": {
-              "background": {
-                "main": {
-                  "value": "rgba(0, 0, 0, 0.5400)"
-                }
-              },
-              "foreground": {
-                "main": {
-                  "value": "#ffffff"
-                }
-              }
-            },
-            "background": {
-              "destructive": {
-                "value": "#eba1a1"
-              },
-              "neutral": {
-                "value": "#92a2ba"
-              },
-              "light": {
-                "value": "#a3c8ff"
-              },
-              "medium": {
-                "value": "#6ea9ff"
-              },
-              "heavy": {
-                "value": "#6889f5"
-              },
-              "x_heavy": {
-                "value": "#3966e9"
-              },
-              "light_secondary": {
-                "value": "#86a9ff"
-              },
-              "medium_secondary": {
-                "value": "#6fa8fd"
-              },
-              "progress": {
-                "value": "rgba(0, 0, 0, 0.0600)"
-              },
-              "overlay": {
-                "value": "rgba(104, 137, 245, 0.0000)"
-              }
-            },
-            "border": {
-              "main": {
-                "value": "rgba(0, 0, 0, 0.0900)"
-              },
-              "secondary": {
-                "value": "rgba(0, 0, 0, 0.0900)"
-              },
-              "data_loss": {
-                "value": "rgba(0, 0, 0, 0.1300)"
-              },
-              "marker": {
-                "value": "rgba(0, 0, 0, 0.4800)"
-              }
-            },
-            "schedule": {
-              "background": {
-                "average": {
-                  "value": "rgba(114, 174, 255, 0.1000)"
-                }
-              },
-              "foreground": {
-                "average": {
-                  "value": "#72aeff"
-                }
-              }
-            }
-          },
-          "result": {
-            "background": {
-              "positive": {
-                "value": "#62d486"
-              },
-              "negative": {
-                "value": "#f07171"
-              },
-              "average": {
-                "value": "#ffb85c"
-              },
-              "indeterminate": {
-                "value": "rgba(0, 0, 0, 0.2000)"
-              }
-            },
-            "overlay": {
-              "positive": {
-                "value": "rgba(53, 252, 73, 0.1400)"
-              },
-              "negative": {
-                "value": "rgba(240, 113, 113, 0.1500)"
-              },
-              "average": {
-                "value": "rgba(255, 184, 92, 0.1000)"
-              },
-              "indeterminate": {
-                "value": "rgba(161, 152, 141, 0.3100)"
-              }
-            },
-            "overlay_bottom": {
-              "positive": {
-                "value": "rgba(86, 255, 139, 0.2200)"
-              },
-              "negative": {
-                "value": "rgba(255, 132, 132, 0.2900)"
-              },
-              "average": {
-                "value": "rgba(255, 200, 111, 0.2900)"
-              },
-              "indeterminate": {
-                "value": "rgba(111, 166, 255, 0.2200)"
-              }
-            }
-          }
-        },
         "dial": {
           "background": {
             "main": {
@@ -2128,142 +1973,6 @@
               },
               "main": {
                 "value": "rgba(0, 0, 0, 0.0900)"
-              }
-            }
-          }
-        },
-        "insights_v3": {
-          "border": {
-            "main": {
-              "value": "rgba(255, 255, 255, 0.3600)"
-            },
-            "secondary": {
-              "value": "rgba(255, 255, 255, 0.2800)"
-            },
-            "tertiary": {
-              "value": "rgba(255, 255, 255, 0.2000)"
-            },
-            "marker": {
-              "value": "#ffffff"
-            }
-          },
-          "foreground": {
-            "description": {
-              "value": "#a7a7a7"
-            },
-            "light": {
-              "value": "#e4f2ff"
-            },
-            "heavy": {
-              "value": "#7aa7d4"
-            },
-            "medium": {
-              "value": "#9cd4ff"
-            },
-            "positive": {
-              "value": "#8ce1a7"
-            }
-          },
-          "pressables": {
-            "background": {
-              "main": {
-                "value": "rgba(0, 0, 0, 0.0900)"
-              }
-            }
-          },
-          "cards": {
-            "background": {
-              "main": {
-                "value": "#403a36"
-              },
-              "secondary": {
-                "value": "#2d2a28"
-              },
-              "tertiary": {
-                "value": "#403a36"
-              }
-            },
-            "border": {
-              "main": {
-                "value": "rgba(255, 255, 255, 0.0600)"
-              }
-            }
-          },
-          "background": {
-            "main": {
-              "value": "#0d0c0b"
-            },
-            "light": {
-              "value": "#cde3f9",
-              "gradient_0": {
-                "value": "rgba(205, 227, 249, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(205, 227, 249, 0.1400)"
-              }
-            },
-            "medium": {
-              "value": "#87c9fb",
-              "gradient_0": {
-                "value": "rgba(135, 201, 251, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(135, 201, 251, 0.1400)"
-              }
-            },
-            "heavy": {
-              "value": "#679bcf",
-              "gradient_0": {
-                "value": "rgba(87, 139, 191, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(87, 139, 191, 0.1400)"
-              }
-            },
-            "x-heavy": {
-              "value": "#3f62a6",
-              "gradient_0": {
-                "value": "rgba(63, 98, 166, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(63, 98, 166, 0.1400)"
-              }
-            },
-            "progress": {
-              "value": "rgba(255, 255, 255, 0.0600)"
-            },
-            "morning": {
-              "gradient_0": {
-                "value": "#619ccb"
-              },
-              "gradient_100": {
-                "value": "#f2b286"
-              }
-            },
-            "night": {
-              "gradient_0": {
-                "value": "#2f4b62"
-              },
-              "gradient_100": {
-                "value": "#5f3f29"
-              }
-            },
-            "empty_state": {
-              "gradient_0": {
-                "value": "rgba(255, 255, 255, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(255, 255, 255, 0.1400)"
-              }
-            }
-          },
-          "progress": {
-            "background": {
-              "main": {
-                "value": "rgba(255, 255, 255, 0.2000)"
-              },
-              "active": {
-                "value": "#ffffff"
               }
             }
           }
@@ -2575,6 +2284,90 @@
               }
             }
           }
+        },
+        "insights": {
+          "background": {
+            "light": {
+              "value": "#d1dae6"
+            },
+            "medium": {
+              "value": "#9fbde4"
+            },
+            "heavy": {
+              "value": "#7594bc"
+            },
+            "x_heavy": {
+              "value": "#436694"
+            }
+          },
+          "graph": {
+            "area": {
+              "start": {
+                "value": "rgba(159, 189, 228, 0.1400)"
+              },
+              "end": {
+                "value": "rgba(159, 189, 228, 0.0000)"
+              }
+            }
+          },
+          "border": {
+            "main": {
+              "value": "rgba(226, 232, 241, 0.2800)"
+            },
+            "strong": {
+              "value": "rgba(255, 255, 255, 0.3600)"
+            }
+          },
+          "accent": {
+            "main": {
+              "value": "#cde3f9"
+            },
+            "light": {
+              "value": "#e4f2ff"
+            }
+          },
+          "foreground": {
+            "positive": {
+              "value": "#8ce1a7"
+            },
+            "label": {
+              "value": "rgba(255, 255, 255, 0.6000)"
+            }
+          },
+          "progress": {
+            "active": {
+              "value": "#ffffff"
+            },
+            "track": {
+              "value": "rgba(255, 255, 255, 0.2000)"
+            }
+          },
+          "pill": {
+            "background": {
+              "value": "rgba(228, 232, 238, 0.0800)"
+            }
+          },
+          "tooltip": {
+            "background": {
+              "value": "rgba(237, 241, 247, 0.6600)"
+            },
+            "foreground": {
+              "value": "#292929"
+            }
+          },
+          "card": {
+            "background": {
+              "value": "rgba(25, 28, 32, 0.6200)"
+            },
+            "border": {
+              "value": "rgba(255, 255, 255, 0.0500)"
+            }
+          },
+          "knob": {
+            "glow": {
+              "value": "rgba(255, 255, 255, 0.2900)"
+            }
+          }
         }
       },
       "shadow": {
@@ -2792,6 +2585,13 @@
               "value": "10px"
             }
           }
+        },
+        "insights": {
+          "graph_knob": {
+            "blur": {
+              "value": "6px"
+            }
+          }
         }
       }
     },
@@ -2911,6 +2711,9 @@
           },
           "device_onboarding": {
             "value": "64px"
+          },
+          "sheet": {
+            "value": "10px"
           }
         },
         "insights": {
@@ -2941,6 +2744,11 @@
             "main": {
               "value": "0.8px"
             }
+          },
+          "card": {
+            "main": {
+              "value": "60px"
+            }
           }
         },
         "cycle_tracking": {
@@ -2958,7 +2766,7 @@
             "value": "32px"
           },
           "main": {
-            "value": "16px"
+            "value": "32px"
           }
         },
         "hot_flash": {
@@ -3215,27 +3023,6 @@
             "background": {
               "main": {
                 "value": "#101214"
-              }
-            }
-          },
-          "insights": {
-            "foreground": {
-              "gradient_0": {
-                "value": "#5fa0f6"
-              },
-              "gradient_50": {
-                "value": "#90b9f1"
-              },
-              "gradient_100": {
-                "value": "#70abff"
-              }
-            },
-            "background": {
-              "main": {
-                "value": "#1a1c1f"
-              },
-              "overlay": {
-                "value": "rgba(101, 165, 255, 0.2700)"
               }
             }
           },
@@ -3607,7 +3394,7 @@
               "value": "#76a0ef"
             },
             "cold_3": {
-              "value": "#5688e9"
+              "value": "#5f91f3"
             },
             "equilibrium_0": {
               "value": "#9f8aee"
@@ -3619,7 +3406,7 @@
               "value": "#ef6466"
             },
             "hot_3": {
-              "value": "#ee5358"
+              "value": "#f95d61"
             }
           }
         },
@@ -3999,6 +3786,9 @@
           },
           "loading": {
             "value": "rgba(0, 0, 0, 0.3700)"
+          },
+          "share": {
+            "value": "rgba(0, 0, 0, 0.4800)"
           }
         },
         "sliders": {
@@ -4574,151 +4364,6 @@
             }
           }
         },
-        "insights": {
-          "graphs": {
-            "foreground": {
-              "medium": {
-                "value": "#a8c3fe"
-              },
-              "heavy": {
-                "value": "#749ef3"
-              },
-              "description": {
-                "value": "#888f98"
-              },
-              "light": {
-                "value": "#dfedff"
-              }
-            },
-            "movements": {
-              "background": {
-                "gradient_start": {
-                  "value": "rgba(226, 232, 241, 0.2000)"
-                },
-                "gradient_end": {
-                  "value": "rgba(226, 232, 241, 0.6000)"
-                },
-                "main": {
-                  "value": "rgba(255, 255, 255, 0.0600)"
-                }
-              }
-            },
-            "tooltip": {
-              "background": {
-                "main": {
-                  "value": "rgba(237, 241, 247, 0.6600)"
-                }
-              },
-              "foreground": {
-                "main": {
-                  "value": "#292929"
-                }
-              }
-            },
-            "background": {
-              "destructive": {
-                "value": "#f3bcbc"
-              },
-              "neutral": {
-                "value": "#a5b1c2"
-              },
-              "light": {
-                "value": "#bbd6fb"
-              },
-              "medium": {
-                "value": "#8eaeff"
-              },
-              "heavy": {
-                "value": "#5689ef"
-              },
-              "x_heavy": {
-                "value": "#375fa9"
-              },
-              "light_secondary": {
-                "value": "#8eaeff"
-              },
-              "medium_secondary": {
-                "value": "#74adff"
-              },
-              "progress": {
-                "value": "rgba(226, 232, 241, 0.0600)"
-              },
-              "overlay": {
-                "value": "rgba(145, 176, 255, 0.1400)"
-              }
-            },
-            "border": {
-              "main": {
-                "value": "rgba(226, 232, 241, 0.2000)"
-              },
-              "secondary": {
-                "value": "rgba(226, 232, 241, 0.1200)"
-              },
-              "data_loss": {
-                "value": "rgba(226, 232, 241, 0.2000)"
-              },
-              "marker": {
-                "value": "#e2e7ee"
-              }
-            },
-            "schedule": {
-              "background": {
-                "average": {
-                  "value": "rgba(226, 232, 241, 0.0600)"
-                }
-              },
-              "foreground": {
-                "average": {
-                  "value": "rgba(219, 233, 253, 0.6000)"
-                }
-              }
-            }
-          },
-          "result": {
-            "background": {
-              "positive": {
-                "value": "#6ec78a"
-              },
-              "negative": {
-                "value": "#ff8585"
-              },
-              "average": {
-                "value": "#ffb85c"
-              },
-              "indeterminate": {
-                "value": "rgba(226, 232, 241, 0.4800)"
-              }
-            },
-            "overlay": {
-              "positive": {
-                "value": "rgba(66, 168, 105, 0.2600)"
-              },
-              "negative": {
-                "value": "rgba(255, 109, 109, 0.2200)"
-              },
-              "average": {
-                "value": "rgba(248, 178, 87, 0.1800)"
-              },
-              "indeterminate": {
-                "value": "rgba(226, 232, 241, 0.1200)"
-              }
-            },
-            "overlay_bottom": {
-              "positive": {
-                "value": "rgba(118, 232, 154, 0.2200)"
-              },
-              "negative": {
-                "value": "rgba(232, 111, 111, 0.2900)"
-              },
-              "average": {
-                "value": "rgba(232, 180, 95, 0.2900)"
-              },
-              "indeterminate": {
-                "value": "rgba(128, 177, 255, 0.2200)"
-              }
-            }
-          }
-        },
         "dial": {
           "background": {
             "main": {
@@ -4923,142 +4568,6 @@
               },
               "main": {
                 "value": "rgba(224, 232, 244, 0.1300)"
-              }
-            }
-          }
-        },
-        "insights_v3": {
-          "border": {
-            "main": {
-              "value": "rgba(255, 255, 255, 0.3600)"
-            },
-            "secondary": {
-              "value": "rgba(255, 255, 255, 0.2800)"
-            },
-            "tertiary": {
-              "value": "rgba(255, 255, 255, 0.2000)"
-            },
-            "marker": {
-              "value": "#ffffff"
-            }
-          },
-          "foreground": {
-            "description": {
-              "value": "#a7a7a7"
-            },
-            "light": {
-              "value": "#e4f2ff"
-            },
-            "heavy": {
-              "value": "#7aa7d4"
-            },
-            "medium": {
-              "value": "#9cd4ff"
-            },
-            "positive": {
-              "value": "#8ce1a7"
-            }
-          },
-          "pressables": {
-            "background": {
-              "main": {
-                "value": "rgba(0, 0, 0, 0.0900)"
-              }
-            }
-          },
-          "cards": {
-            "background": {
-              "main": {
-                "value": "#403a36"
-              },
-              "secondary": {
-                "value": "#2d2a28"
-              },
-              "tertiary": {
-                "value": "#403a36"
-              }
-            },
-            "border": {
-              "main": {
-                "value": "rgba(255, 255, 255, 0.0600)"
-              }
-            }
-          },
-          "background": {
-            "main": {
-              "value": "#0d0c0b"
-            },
-            "light": {
-              "value": "#cde3f9",
-              "gradient_0": {
-                "value": "rgba(205, 227, 249, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(205, 227, 249, 0.1400)"
-              }
-            },
-            "medium": {
-              "value": "#87c9fb",
-              "gradient_0": {
-                "value": "rgba(135, 201, 251, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(135, 201, 251, 0.1400)"
-              }
-            },
-            "heavy": {
-              "value": "#679bcf",
-              "gradient_0": {
-                "value": "rgba(87, 139, 191, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(87, 139, 191, 0.1400)"
-              }
-            },
-            "x-heavy": {
-              "value": "#3f62a6",
-              "gradient_0": {
-                "value": "rgba(63, 98, 166, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(63, 98, 166, 0.1400)"
-              }
-            },
-            "progress": {
-              "value": "rgba(255, 255, 255, 0.0600)"
-            },
-            "morning": {
-              "gradient_0": {
-                "value": "#619ccb"
-              },
-              "gradient_100": {
-                "value": "#f2b286"
-              }
-            },
-            "night": {
-              "gradient_0": {
-                "value": "#2f4b62"
-              },
-              "gradient_100": {
-                "value": "#5f3f29"
-              }
-            },
-            "empty_state": {
-              "gradient_0": {
-                "value": "rgba(255, 255, 255, 0.0000)"
-              },
-              "gradient_100": {
-                "value": "rgba(255, 255, 255, 0.1400)"
-              }
-            }
-          },
-          "progress": {
-            "background": {
-              "main": {
-                "value": "rgba(255, 255, 255, 0.2000)"
-              },
-              "active": {
-                "value": "#ffffff"
               }
             }
           }
@@ -5298,7 +4807,7 @@
           },
           "selection": {
             "main": {
-              "value": "rgba(225, 230, 239, 0.1500)"
+              "value": "rgba(225, 230, 239, 0.2000)"
             }
           }
         },
@@ -5319,7 +4828,7 @@
         "glass_card": {
           "background": {
             "main": {
-              "value": "rgba(225, 230, 239, 0.1500)"
+              "value": "rgba(225, 230, 239, 0.2000)"
             },
             "secondary": {
               "value": "rgba(51, 54, 57, 0.4800)"
@@ -5368,6 +4877,90 @@
               "main": {
                 "value": "#fff5f8"
               }
+            }
+          }
+        },
+        "insights": {
+          "background": {
+            "light": {
+              "value": "#d1dae6"
+            },
+            "medium": {
+              "value": "#9fbde4"
+            },
+            "heavy": {
+              "value": "#7594bc"
+            },
+            "x_heavy": {
+              "value": "#436694"
+            }
+          },
+          "graph": {
+            "area": {
+              "start": {
+                "value": "rgba(159, 189, 228, 0.1400)"
+              },
+              "end": {
+                "value": "rgba(159, 189, 228, 0.0000)"
+              }
+            }
+          },
+          "border": {
+            "main": {
+              "value": "rgba(226, 232, 241, 0.2800)"
+            },
+            "strong": {
+              "value": "rgba(255, 255, 255, 0.3600)"
+            }
+          },
+          "accent": {
+            "main": {
+              "value": "#cde3f9"
+            },
+            "light": {
+              "value": "#e4f2ff"
+            }
+          },
+          "foreground": {
+            "positive": {
+              "value": "#8ce1a7"
+            },
+            "label": {
+              "value": "rgba(255, 255, 255, 0.6000)"
+            }
+          },
+          "progress": {
+            "active": {
+              "value": "#ffffff"
+            },
+            "track": {
+              "value": "rgba(255, 255, 255, 0.2000)"
+            }
+          },
+          "pill": {
+            "background": {
+              "value": "rgba(228, 232, 238, 0.0800)"
+            }
+          },
+          "tooltip": {
+            "background": {
+              "value": "rgba(237, 241, 247, 0.6600)"
+            },
+            "foreground": {
+              "value": "#292929"
+            }
+          },
+          "card": {
+            "background": {
+              "value": "rgba(25, 28, 32, 0.6200)"
+            },
+            "border": {
+              "value": "rgba(255, 255, 255, 0.0500)"
+            }
+          },
+          "knob": {
+            "glow": {
+              "value": "rgba(255, 255, 255, 0.2900)"
             }
           }
         }
@@ -5585,6 +5178,13 @@
             },
             "blur": {
               "value": "10px"
+            }
+          }
+        },
+        "insights": {
+          "graph_knob": {
+            "blur": {
+              "value": "6px"
             }
           }
         }
